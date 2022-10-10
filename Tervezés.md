@@ -1,0 +1,21 @@
+Az első fázis során a tervezésen van a hangsúly. Ebben a részben a rendszer architektúraterveit kell elkészíteni. A beadáskor az SDL folyamat requirements és design fázisaihoz tartozó dokumentumokat, valamint egy tesztelési tervet kell leadni. Ezeket az anyagokat a projekt wiki oldalán kell elkészíteni. (A beadás a wiki git commit.)
+
+- [gyak doksi](https://edu.vik.bme.hu/pluginfile.php/350378/mod_resource/content/1/01-SecureCoding-gyak.pdf)
+- [crysys](https://www.crysys.hu/education/VIHIMA06)
+- [diagram szerkesztő](https://app.diagrams.net/)
+
+## Követelmények
+- funkcionális követelmények
+- biztonsági követelmények és célok
+- threat assesment
+-biztonsági funk
+
+## Architektúra
+- strukt
+- vis
+
+## Technológiák
+- backend oldal: .NET C#
+- kliens oldal: mobil - Android
+
+## Tesztelési terv
