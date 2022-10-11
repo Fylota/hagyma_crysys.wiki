@@ -14,22 +14,47 @@ Az első fázis során a tervezésen van a hangsúly. Ebben a részben a rendsze
 [[https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Use_Case.svg]]
 
 ### Szerver oldali funkciókövetelmények
-* CAFF feldolgozási képesség
-* teljesítménymegfontolásokból C/C++ nyelven kell implementálni
-* feladat: a CAFF fájlból egy előnézet generálása a webshopban megjelenítéshez
+* Szervernek fel kell tudnia dolgozni CAFF formátumú fájlokat
+* A CAFF fájl feldolgozó komponenst teljesítménymegfontolásokból C/C++ nyelven kell implementálni
+* A szervernek tudnia kell előnézetet generálni CAFF fájlból a webshopban megjelenítéshez
 
 ### Kliens oldali követelmények
-* vagy egy webes vagy iOS vagy Android implementáció
+* A klienst vagy egy webes vagy iOS vagy Android platformon kell implementálni
 
-### biztonsági követelmények és célok
+### Biztonsági követelmények és célok
 * Bizalmasság (confidentiality)
+
+  * A felhasználók személyes adatait csak ők maguk és az adminisztrátorok ismerhetik meg és módosíthatják, illetve törölhetik a felhasználót. 
+  * A felhasználók csak a saját nevükben tölthetnek fel CAFF fájlokat és csak az általuk feltöltötteket törölhetik. 
+  * A felhasználók minden a webshopba feltöltött képhez fűzhetnek megjegyzéseket és azok között mind kereshetnek. A megjegyzéseket minden regisztrált felhasználó láthatja. 
+  * Az adminisztrátorok minden fájlt és megjegyzést törölhetnek. 
+
 * Integritás (integrity)
+
+  * A felhasználók csak a saját személyes adataikat módosíthatják. 
+  * A felhasználók csak a saját feltöltött CAFF fájljaikat törölhetik. 
+  * Adatokat módosítani és törölni csak az adminisztrátor tud. 
+
 * Elérhetőség (availability)
+
+  * A bejelentkezett felhasználó számára bármikor elérhető az online áruház. 
+  * A felhasználók bármikor regisztrálhatnak. 
+
 * Autentikáció (authentication)
+
+  * A felhasználók csak bejelentkezve használhatják az online áruházat. 
+  * A felhasználói fiókot a felhasználó regisztrációval hozhatja létre. 
+
 * Autorizáció (authorization)
+
+  * Adatokat módosítani és törölni csak az adminisztrátor tud. 
+  * Fájlokat keresni, letölteni és feltölteni csak bejelentkezett felhasználók tudnak. 
+
 * Auditálás (auditing)
 
+  * A felhasználók tevékenységét naplózni kell. 
 
+[[https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Sec_Use_Case.svg]]
 
 
 ### Threat assesment
