@@ -11,12 +11,27 @@ Az első fázis során a tervezésen van a hangsúly. Ebben a részben a rendsze
 * felhasználóknak kell tudni CAFF fájlhoz megjegyzést hozzáfűzni
 * a rendszerben legyen adminisztrátor felhasználó, aki tud adatokat módosítani, törölni
 
+[[https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Use_Case.svg]]
 
 ### Szerver oldali funkciókövetelmények
 * CAFF feldolgozási képesség
 * teljesítménymegfontolásokból C/C++ nyelven kell implementálni
 * feladat: a CAFF fájlból egy előnézet generálása a webshopban megjelenítéshez
+
+### Kliens oldali követelmények
+* vagy egy webes vagy iOS vagy Android implementáció
+
 ### biztonsági követelmények és célok
+* Bizalmasság (confidentiality)
+* Integritás (integrity)
+* Elérhetőség (availability)
+* Autentikáció (authentication)
+* Autorizáció (authorization)
+* Auditálás (auditing)
+
+
+
+
 ### threat assesment
 ###biztonsági funk
 
