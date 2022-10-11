@@ -65,6 +65,7 @@ Az első fázis során a tervezésen van a hangsúly. Ebben a részben a rendsze
 * logikai assetek: CAFF fájlok, felhasználók személyes adatai, fájlokhoz fűzött megjegyzések 
 
 [[https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Data_flow_chart.svg]]
+[[https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Data_flow_chart_with_Admin.svg]]
 #### Támadó modell kidolgozása
 STRIDE keretrendszer használata 
 
