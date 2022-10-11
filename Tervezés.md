@@ -98,6 +98,8 @@ STRIDE keretrendszer használata
 
 ## Architektúra tervek
 ### A rendszer struktúrája
+![Component diagram](https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Component_diagram.svg)
+![Component diagram with UMLSec extension](https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Sec_component_diagram.svg)
 ### A rendszer viselkedése
 
 ## Technológiák
