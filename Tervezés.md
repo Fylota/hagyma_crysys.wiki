@@ -94,9 +94,11 @@ STRIDE keretrendszer használata
 * Jelszavak biztonságos tárolása 
 * Jelszó policy a felhasználói fiókokhoz 
 
-## Architektúra
-- strukt
-- vis
+
+
+## Architektúra tervek
+### A rendszer struktúrája
+### A rendszer viselkedése
 
 ## Technológiák
 - backend oldal: .NET C#
