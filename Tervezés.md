@@ -32,8 +32,8 @@ Az első fázis során a tervezésen van a hangsúly. Ebben a részben a rendsze
 
 
 
-### threat assesment
-###biztonsági funk
+### Threat assesment
+## Assetek megállapítása
 
 ## Architektúra
 - strukt
