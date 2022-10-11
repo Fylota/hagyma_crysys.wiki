@@ -58,7 +58,40 @@ Az első fázis során a tervezésen van a hangsúly. Ebben a részben a rendsze
 
 
 ### Threat assesment
-## Assetek megállapítása
+#### Assetek megállapítása
+
+* fizikai assetek: szerver 
+* emberi assetek: felhasználók és adminisztrátorok 
+* logikai assetek: CAFF fájlok, felhasználók személyes adatai, fájlokhoz fűzött megjegyzések 
+
+[[https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Data_flow_chart.svg]]
+#### Támadó modell kidolgozása
+STRIDE keretrendszer használata 
+
+* Megszemélyesítés (spoofing) 
+* Hamisítás (tampering) 
+* Tevékenységek letagadása (repudiation) 
+* Információ szivárgás (information disclosure) 
+* Szolgáltatás-megtagadás (denial of service) 
+* Jogosultsági szint emelése (elevation of privilege) 
+
+#### Támadási szcenáriók (Abuse cases) 
+
+* Felhasználó megpróbálja másik felhasználó személyes adatait megtekinteni. 
+* Felhasználó megpróbálja másik felhasználó személyes adatait módosítani. 
+* Felhasználó próbálja más felhasználók által feltöltött CAFF képeket törölni. 
+* Felhasználó próbálja más felhasználók által írt megjegyzéseket módosítani, törölni. 
+* Felhasználó más nevében próbál CAFF fájlt feltölteni. 
+* Felhasználó megpróbál admin jogosultságot adni magának. 
+* Felhasználó megpróbálja törölni a naplózott tevékenységeit. 
+
+### Szükséges biztonsági funkcionalitások 
+
+* Szerep alapú autorizációs mechanizmus 
+* Tevékenységek naplózása, kiemelt figyelemmel az adminisztrátorra, mivel tevékenységük nincs korlátozva. 
+* Személyes adatok titkosítása 
+* Jelszavak biztonságos tárolása 
+* Jelszó policy a felhasználói fiókokhoz 
 
 ## Architektúra
 - strukt
