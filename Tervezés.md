@@ -5,10 +5,20 @@ Az első fázis során a tervezésen van a hangsúly. Ebben a részben a rendsze
 - [diagram szerkesztő](https://app.diagrams.net/)
 
 ## Követelmények
-- funkcionális követelmények
-- biztonsági követelmények és célok
-- threat assesment
--biztonsági funk
+### Funkcionális követelmények
+* felhasználóknak kell tudni regisztrálni és belépni
+* felhasználóknak kell tudni CAFF fájlt feltölteni, letölteni, keresni
+* felhasználóknak kell tudni CAFF fájlhoz megjegyzést hozzáfűzni
+* a rendszerben legyen adminisztrátor felhasználó, aki tud adatokat módosítani, törölni
+
+
+### Szerver oldali funkciókövetelmények
+* CAFF feldolgozási képesség
+* teljesítménymegfontolásokból C/C++ nyelven kell implementálni
+* feladat: a CAFF fájlból egy előnézet generálása a webshopban megjelenítéshez
+### biztonsági követelmények és célok
+### threat assesment
+###biztonsági funk
 
 ## Architektúra
 - strukt
