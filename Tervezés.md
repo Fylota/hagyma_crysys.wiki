@@ -29,6 +29,12 @@ A fenti követelmények alapján az alábbi use case diagrammal dokumentáltuk a
 * A klienst vagy egy webes vagy iOS vagy Android platformon kell implementálni
 
 ### Biztonsági követelmények és célok
+
+A funkcionális követelmények ismeretében nagy vonalakban felvázoltuk a rendszert és annak környezetét, amely az alábbi ábrán látható:
+
+[[https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/System_design.png]]
+
+
 * Bizalmasság (confidentiality)
 
   * A felhasználók személyes adatait csak ők maguk és az adminisztrátorok ismerhetik meg és módosíthatják, illetve törölhetik a felhasználót. 
