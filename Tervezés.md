@@ -5,11 +5,18 @@ Az első fázis során a tervezésen van a hangsúly. Ebben a részben a rendsze
 - [diagram szerkesztő](https://app.diagrams.net/)
 
 ## Követelmények
+
+A funkcionális követelmények felhasználásával meghatároztuk a rendszer egyes szereplőinek lehetséges tevékenységeit. A felhasználói szcenáriókat use case diagram formájában dokumentáltuk.
+
 ### Funkcionális követelmények
+A rendzser funkcionális követelményei az alábbiak:
+
 * felhasználóknak kell tudni regisztrálni és belépni
 * felhasználóknak kell tudni CAFF fájlt feltölteni, letölteni, keresni
 * felhasználóknak kell tudni CAFF fájlhoz megjegyzést hozzáfűzni
 * a rendszerben legyen adminisztrátor felhasználó, aki tud adatokat módosítani, törölni
+
+A fenti követelmények alapján az alábbi use case diagrammal dokumentáltuk a felhasználói szcenáriókat:
 
 [[https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Use_Case.svg]]
 
@@ -58,6 +65,9 @@ Az első fázis során a tervezésen van a hangsúly. Ebben a részben a rendsze
 
 
 ### Threat assesment
+
+A threat assessment folyamata alatt két tevékenységet végeztünk el: megállapítottuk az asseteket a rendszer use case-e alapján figyelembe véve a biztonsági követelményeket, illetve azonosítottunk potenciális veszélyeket a STRIDE keretrendszer segítségével.
+
 #### Assetek megállapítása
 
 * fizikai assetek: szerver 
