@@ -16,7 +16,7 @@ A fenti követelmények alapján az alábbi use case diagrammal dokumentáltuk a
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Use_Case.svg">
 </p>
 <p align = "center">
-Fig.1 - Use case diagram
+1. ábra - Use case diagram
 </p>
 
 ### Szerver oldali funkciókövetelmények
@@ -35,7 +35,7 @@ A funkcionális követelmények ismeretében nagy vonalakban felvázoltuk a rend
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/System_design.png">
 </p>
 <p align = "center">
-Fig.2 - System design
+2. ábra - Rendszer terv (System design)
 </p>
 
 * Bizalmasság (confidentiality)
@@ -74,7 +74,7 @@ Fig.2 - System design
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Sec_Use_Case.svg">
 </p>
 <p align = "center">
-Fig.3 - Security use case diagram
+3. ábra - Biztonsági use case diagram (Security use case diagram)
 </p>
 
 ### Threat assesment
@@ -91,14 +91,14 @@ A threat assessment folyamata alatt két tevékenységet végeztünk el: megáll
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Data_flow_chart.svg">
 </p>
 <p align = "center">
-Fig.4 - Data flow chart
+4. ábra - Adatfolyam ábra (Data flow chart)
 </p>
 
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Data_flow_chart_with_Admin.svg">
 </p>
 <p align = "center">
-Fig.5 - Data flow chart with admin
+5. ábra - Adatfolyam ábra az adminisztrátorral (Data flow chart with admin)
 </p>
 
 #### Támadó modell kidolgozása
@@ -138,14 +138,14 @@ STRIDE keretrendszer használata
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Component_diagram.svg">
 </p>
 <p align = "center">
-Fig.6 - Component diagram
+6. ábra - Komponens diagram (Component diagram)
 </p>
 
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Sec_component_diagram.svg">
 </p>
 <p align = "center">
-Fig.7 - Security component diagram
+7. ábra - Biztonsági komponens diagram (Security component diagram)
 </p>
 
 ### A rendszer viselkedése
@@ -153,67 +153,67 @@ Fig.7 - Security component diagram
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_register/Register.svg">
 </p>
 <p align = "center">
-Fig.8 - Sequence diagram
+8. ábra - Regisztrálás
 </p>
 
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_login/LogIn.svg">
 </p>
 <p align = "center">
-Fig.9 - Sequence diagram
+9. ábra - Bejelentkezés
 </p>
 
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_download/Download.svg">
 </p>
 <p align = "center">
-Fig.10 - Sequence diagram
+10. ábra - CAFF fájl letöltése
 </p>
 
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_buy/Buy.svg">
 </p>
 <p align = "center">
-Fig.11 - Sequence diagram
+11. ábra - Vásárlás/Fizetés
 </p>
 
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_upload/Upload.svg">
 </p>
 <p align = "center">
-Fig.12 - Sequence diagram
+12. ábra - CAFF fájl feltöltése
 </p>
 
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_viewData/ViewData.svg">
 </p>
 <p align = "center">
-Fig.13 - Sequence diagram
+13. ábra - CAFF adatainak megtekintése
 </p>
 
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_delete/Delete.svg">
 </p>
 <p align = "center">
-Fig.14 - Sequence diagram
+14. ábra - CAFF fájl törlése
 </p>
 
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_admin_delete/AdminDelete.svg">
 </p>
 <p align = "center">
-Fig.15 - Sequence diagram
+15. ábra - CAFF adat törlése az adminisztrátor által
 </p>
 
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_admin_modify/AdminModify.svg">
 </p>
 <p align = "center">
-Fig.16 - Sequence diagram
+16. ábra - Adatok törlése az adminisztrátor által
 </p>
 
 ## Technológiák
-- backend oldal: .NET C#
+- backend oldal: .NET C#, C++ (CAFF parser)
 - kliens oldal: mobil - Android
 
 ## Tesztelési terv
