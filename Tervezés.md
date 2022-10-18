@@ -12,7 +12,12 @@ A rendzser funkcionális követelményei az alábbiak:
 
 A fenti követelmények alapján az alábbi use case diagrammal dokumentáltuk a felhasználói szcenáriókat:
 
-[[https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Use_Case.svg]]
+<p align = "center">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Use_Case.svg">
+</p>
+<p align = "center">
+Fig.1 - Use case diagram
+</p>
 
 ### Szerver oldali funkciókövetelmények
 * Szervernek fel kell tudnia dolgozni CAFF formátumú fájlokat
@@ -26,8 +31,12 @@ A fenti követelmények alapján az alábbi use case diagrammal dokumentáltuk a
 
 A funkcionális követelmények ismeretében nagy vonalakban felvázoltuk a rendszert és annak környezetét, amely az alábbi ábrán látható:
 
-[[https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/System_design.png]]
-
+<p align = "center">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/System_design.png">
+</p>
+<p align = "center">
+Fig.2 - System design
+</p>
 
 * Bizalmasság (confidentiality)
 
@@ -61,8 +70,12 @@ A funkcionális követelmények ismeretében nagy vonalakban felvázoltuk a rend
 
   * A felhasználók tevékenységét naplózni kell. 
 
-[[https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Sec_Use_Case.svg]]
-
+<p align = "center">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Sec_Use_Case.svg">
+</p>
+<p align = "center">
+Fig.3 - Security use case diagram
+</p>
 
 ### Threat assesment
 
@@ -74,8 +87,19 @@ A threat assessment folyamata alatt két tevékenységet végeztünk el: megáll
 * emberi assetek: felhasználók és adminisztrátorok 
 * logikai assetek: CAFF fájlok, felhasználók személyes adatai, fájlokhoz fűzött megjegyzések 
 
-[[https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Data_flow_chart.svg]]
-[[https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Data_flow_chart_with_Admin.svg]]
+<p align = "center">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Data_flow_chart.svg">
+</p>
+<p align = "center">
+Fig.4 - Data flow chart
+</p>
+
+<p align = "center">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Data_flow_chart_with_Admin.svg">
+</p>
+<p align = "center">
+Fig.5 - Data flow chart with admin
+</p>
 #### Támadó modell kidolgozása
 STRIDE keretrendszer használata 
 
@@ -108,9 +132,75 @@ STRIDE keretrendszer használata
 
 ## Architektúra tervek
 ### A rendszer struktúrája
-![Component diagram](https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Component_diagram.svg)
-![Component diagram with UMLSec extension](https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Sec_component_diagram.svg)
+<p align = "center">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Component_diagram.svg">
+</p>
+<p align = "center">
+Fig.6 - Component diagram
+</p>
+
+<p align = "center">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Sec_component_diagram.svg">
+</p>
+<p align = "center">
+Fig.7 - Security component diagram
+</p>
 ### A rendszer viselkedése
+<p align = "center">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/valami.svg">
+</p>
+<p align = "center">
+Fig.8 - Sequence diagram
+</p>
+
+<p align = "center">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/valami.svg">
+</p>
+<p align = "center">
+Fig.9 - Sequence diagram
+</p>
+
+<p align = "center">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/valami.svg">
+</p>
+<p align = "center">
+Fig.10 - Sequence diagram
+</p>
+
+<p align = "center">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/valami.svg">
+</p>
+<p align = "center">
+Fig.11 - Sequence diagram
+</p>
+
+<p align = "center">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/valami.svg">
+</p>
+<p align = "center">
+Fig.12 - Sequence diagram
+</p>
+
+<p align = "center">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/valami.svg">
+</p>
+<p align = "center">
+Fig.13 - Sequence diagram
+</p>
+
+<p align = "center">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/valami.svg">
+</p>
+<p align = "center">
+Fig.14 - Sequence diagram
+</p>
+
+<p align = "center">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/valami.svg">
+</p>
+<p align = "center">
+Fig.15 - Sequence diagram
+</p>
 
 ## Technológiák
 - backend oldal: .NET C#
