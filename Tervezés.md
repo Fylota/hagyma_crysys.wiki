@@ -209,7 +209,7 @@ STRIDE keretrendszer használata
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_admin_modify/AdminModify.svg">
 </p>
 <p align = "center">
-16. ábra - Adatok törlése az adminisztrátor által
+16. ábra - Adatok módosítása az adminisztrátor által
 </p>
 
 ## Technológiák
