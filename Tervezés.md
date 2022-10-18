@@ -94,6 +94,8 @@ A threat assessment folyamata alatt két tevékenységet végeztünk el: megáll
 4. ábra - Adatfolyam ábra (Data flow chart)
 </p>
 
+***
+
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Data_flow_chart_with_Admin.svg">
 </p>
@@ -141,6 +143,8 @@ STRIDE keretrendszer használata
 6. ábra - Komponens diagram (Component diagram)
 </p>
 
+***
+
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Sec_component_diagram.svg">
 </p>
@@ -156,12 +160,16 @@ STRIDE keretrendszer használata
 8. ábra - Regisztrálás
 </p>
 
+***
+
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_login/LogIn.svg">
 </p>
 <p align = "center">
 9. ábra - Bejelentkezés
 </p>
+
+***
 
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_download/Download.svg">
@@ -170,12 +178,16 @@ STRIDE keretrendszer használata
 10. ábra - CAFF fájl letöltése
 </p>
 
+***
+
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_buy/Buy.svg">
 </p>
 <p align = "center">
 11. ábra - Vásárlás/Fizetés
 </p>
+
+***
 
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_upload/Upload.svg">
@@ -184,12 +196,16 @@ STRIDE keretrendszer használata
 12. ábra - CAFF fájl feltöltése
 </p>
 
+***
+
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_viewData/ViewData.svg">
 </p>
 <p align = "center">
 13. ábra - CAFF adatainak megtekintése
 </p>
+
+***
 
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_delete/Delete.svg">
@@ -198,12 +214,16 @@ STRIDE keretrendszer használata
 14. ábra - CAFF fájl törlése
 </p>
 
+***
+
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_admin_delete/AdminDelete.svg">
 </p>
 <p align = "center">
 15. ábra - CAFF adat törlése az adminisztrátor által
 </p>
+
+***
 
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_admin_modify/AdminModify.svg">
