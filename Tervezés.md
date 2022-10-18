@@ -123,3 +123,39 @@ STRIDE keretrendszer használata
 - kliens oldal: mobil - Android
 
 ## Tesztelési terv
+
+### Célok (objective)
+Főbb céljaink a tesztelés során a következők:
+* Funkciók helyes működésének biztosítása 
+* Biztonság biztosítása 
+* UI tesztelése 
+
+### Scope
+A tesztelés scope-ját a tesztelendő rész határozza meg
+* Componenet/Unit
+* Integration
+* System
+
+### Funkcionális tesztelés
+* Keresés a képek között
+* Kommentek írása
+* Regisztráció működése
+* Féjlfeltöltés/letöltés
+* Fizetés végrehajtásának működése
+* CAFF fájlok feldolgozásának működése
+
+### Biztonsági tesztelés
+* Felhasználói jogosultságok tesztelése (ki töltheti le az adott képet, ki törölheti stb.)
+* Adminisztrátori jogosultságok tesztelése
+
+### Módszerek
+1. Statikus analízis: 
+> * Sonar Lint integrálva IDE-be. Ezzel valós idejű visszajelzést kapunk a kódminőségről. 
+> * Code review: Manuális code review GitHub-on pull request esetén. 
+2. Dinamikus analízis:
+> * Fuzzing
+3. Native memory analysis:
+> * Valgrind
+
+[Forrás](Fundamentals of testing Android apps  |  Android Developers )
+
