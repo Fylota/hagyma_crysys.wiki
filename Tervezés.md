@@ -126,7 +126,7 @@ Főbb céljaink a tesztelés során a következők:
 
 ### Scope
 A tesztelés scope-ját a tesztelendő rész határozza meg
-* Componenet/Unit
+* Component/Unit
 * Integration
 * System
 
@@ -134,7 +134,7 @@ A tesztelés scope-ját a tesztelendő rész határozza meg
 * Keresés a képek között
 * Kommentek írása
 * Regisztráció működése
-* Féjlfeltöltés/letöltés
+* Fájlfeltöltés/letöltés
 * Fizetés végrehajtásának működése
 * CAFF fájlok feldolgozásának működése
 
@@ -149,7 +149,7 @@ A tesztelés scope-ját a tesztelendő rész határozza meg
 1. Statikus analízis: 
    * Sonar Lint integrálva IDE-be. Ezzel valós idejű visszajelzést kapunk a kódminőségről. Egyszerre több különböző coding standard betartását segítik elő Sonar Lint szabályai: cert, misra, cwe, sans, owasp stb.
    * Code review: 
-      - Manuális code review GitHub-on pull request esetén. 
+      - Manuális code review GitHub-on pull request során. 
 2. Dinamikus analízis:
    * Fuzzing
 3. Native memory analysis:
