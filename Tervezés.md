@@ -147,6 +147,9 @@ A tesztelés scope-ját a tesztelendő rész határozza meg
 ### Biztonsági tesztelés
 * Felhasználói jogosultságok tesztelése (ki töltheti le az adott képet, ki törölheti stb.)
 * Adminisztrátori jogosultságok tesztelése
+* Natív CAFF parser dinamikus tesztelése
+* Coding standard kiválasztva
+* Coding standard betartásához statikus elemző
 
 ### Módszerek
 1. Statikus analízis: 
