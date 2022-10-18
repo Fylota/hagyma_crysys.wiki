@@ -150,12 +150,13 @@ A tesztelés scope-ját a tesztelendő rész határozza meg
 
 ### Módszerek
 1. Statikus analízis: 
-> * Sonar Lint integrálva IDE-be. Ezzel valós idejű visszajelzést kapunk a kódminőségről. 
-> * Code review: Manuális code review GitHub-on pull request esetén. 
+   * Sonar Lint integrálva IDE-be. Ezzel valós idejű visszajelzést kapunk a kódminőségről. 
+   * Code review: 
+      - Manuális code review GitHub-on pull request esetén. 
 2. Dinamikus analízis:
-> * Fuzzing
+   * Fuzzing
 3. Native memory analysis:
-> * Valgrind
+   * Valgrind
 
 [Fundamentals of testing Android apps  |  Android Developers](https://developer.android.com/training/testing/fundamentals)
 
