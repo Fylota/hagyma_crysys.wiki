@@ -157,5 +157,5 @@ A tesztelés scope-ját a tesztelendő rész határozza meg
 3. Native memory analysis:
 > * Valgrind
 
-[Forrás](Fundamentals of testing Android apps  |  Android Developers )
+[Fundamentals of testing Android apps  |  Android Developers](https://developer.android.com/training/testing/fundamentals)
 
