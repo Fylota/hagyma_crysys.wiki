@@ -224,12 +224,6 @@ Főbb céljaink a tesztelés során a következők:
 * Biztonság biztosítása 
 * UI tesztelése 
 
-### Scope
-A tesztelés scope-ját a tesztelendő rész határozza meg
-* Component/Unit
-* Integration
-* System
-
 ### Funkcionális tesztelés
 * Keresés a képek között
 * Kommentek írása
@@ -243,7 +237,11 @@ A tesztelés scope-ját a tesztelendő rész határozza meg
 * Adminisztrátori jogosultságok tesztelése
 * Natív CAFF parser dinamikus tesztelése
 * Coding standard kiválasztva
+   - C# esetén a Visual Studio beépített coding standard-jét alkalmazzuk
+   - Android esetén az Android Studio beépített coding standard-jét alkalmazzuk
+   - C++ esetén a Microsoft-os coding standard-t alkalmazzuk
 * Coding standard betartásához statikus elemző
+   - A használt fejlesztői környezetek figyelni fognak erre (Visual Studio, Android Studio, CLion)
 
 ### Módszerek
 1. Statikus analízis: 
