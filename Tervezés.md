@@ -100,6 +100,7 @@ Fig.4 - Data flow chart
 <p align = "center">
 Fig.5 - Data flow chart with admin
 </p>
+
 #### Támadó modell kidolgozása
 STRIDE keretrendszer használata 
 
@@ -131,6 +132,7 @@ STRIDE keretrendszer használata
 
 
 ## Architektúra tervek
+
 ### A rendszer struktúrája
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Component_diagram.svg">
@@ -145,6 +147,7 @@ Fig.6 - Component diagram
 <p align = "center">
 Fig.7 - Security component diagram
 </p>
+
 ### A rendszer viselkedése
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/valami.svg">
