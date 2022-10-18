@@ -150,59 +150,66 @@ Fig.7 - Security component diagram
 
 ### A rendszer viselkedése
 <p align = "center">
-<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/valami.svg">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_register/Register.svg">
 </p>
 <p align = "center">
 Fig.8 - Sequence diagram
 </p>
 
 <p align = "center">
-<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/valami.svg">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_login/LogIn.svg">
 </p>
 <p align = "center">
 Fig.9 - Sequence diagram
 </p>
 
 <p align = "center">
-<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/valami.svg">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_download/Download.svg">
 </p>
 <p align = "center">
 Fig.10 - Sequence diagram
 </p>
 
 <p align = "center">
-<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/valami.svg">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_buy/Buy.svg">
 </p>
 <p align = "center">
 Fig.11 - Sequence diagram
 </p>
 
 <p align = "center">
-<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/valami.svg">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_upload/Upload.svg">
 </p>
 <p align = "center">
 Fig.12 - Sequence diagram
 </p>
 
 <p align = "center">
-<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/valami.svg">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_viewData/ViewData.svg">
 </p>
 <p align = "center">
 Fig.13 - Sequence diagram
 </p>
 
 <p align = "center">
-<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/valami.svg">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_delete/Delete.svg">
 </p>
 <p align = "center">
 Fig.14 - Sequence diagram
 </p>
 
 <p align = "center">
-<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/valami.svg">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_admin_delete/AdminDelete.svg">
 </p>
 <p align = "center">
 Fig.15 - Sequence diagram
+</p>
+
+<p align = "center">
+<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/sequence_admin_modify/AdminModify.svg">
+</p>
+<p align = "center">
+Fig.16 - Sequence diagram
 </p>
 
 ## Technológiák
