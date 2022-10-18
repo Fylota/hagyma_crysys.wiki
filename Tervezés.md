@@ -150,8 +150,11 @@ A tesztelés scope-ját a tesztelendő rész határozza meg
    * Sonar Lint integrálva IDE-be. Ezzel valós idejű visszajelzést kapunk a kódminőségről. Egyszerre több különböző coding standard betartását segítik elő Sonar Lint szabályai: cert, misra, cwe, sans, owasp stb.
    * Code review: 
       - Manuális code review GitHub-on pull request során. 
-2. Dinamikus analízis:
+2. Natív CAFF parser dinamikus tesztelése:
+   * Unit tesztek CIFF parsolására
+   * Integration tesztek CAFF fájlok parsolására.
+3. Dinamikus analízis:
    * Fuzzing
-3. Native memory analysis:
+4. Native memory analysis:
    * Valgrind
 
