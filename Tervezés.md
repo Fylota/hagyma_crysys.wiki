@@ -1,9 +1,3 @@
-Az első fázis során a tervezésen van a hangsúly. Ebben a részben a rendszer architektúraterveit kell elkészíteni. A beadáskor az SDL folyamat requirements és design fázisaihoz tartozó dokumentumokat, valamint egy tesztelési tervet kell leadni. Ezeket az anyagokat a projekt wiki oldalán kell elkészíteni. (A beadás a wiki git commit.)
-
-- [gyak doksi](https://edu.vik.bme.hu/pluginfile.php/350378/mod_resource/content/1/01-SecureCoding-gyak.pdf)
-- [crysys](https://www.crysys.hu/education/VIHIMA06)
-- [diagram szerkesztő](https://app.diagrams.net/)
-
 ## Követelmények
 
 A funkcionális követelmények felhasználásával meghatároztuk a rendszer egyes szereplőinek lehetséges tevékenységeit. A felhasználói szcenáriókat use case diagram formájában dokumentáltuk.
@@ -153,13 +147,11 @@ A tesztelés scope-ját a tesztelendő rész határozza meg
 
 ### Módszerek
 1. Statikus analízis: 
-   * Sonar Lint integrálva IDE-be. Ezzel valós idejű visszajelzést kapunk a kódminőségről. 
+   * Sonar Lint integrálva IDE-be. Ezzel valós idejű visszajelzést kapunk a kódminőségről. Egyszerre több különböző coding standard betartását segítik elő Sonar Lint szabályai: cert, misra, cwe, sans, owasp stb.
    * Code review: 
       - Manuális code review GitHub-on pull request esetén. 
 2. Dinamikus analízis:
    * Fuzzing
 3. Native memory analysis:
    * Valgrind
-
-[Fundamentals of testing Android apps  |  Android Developers](https://developer.android.com/training/testing/fundamentals)
 
