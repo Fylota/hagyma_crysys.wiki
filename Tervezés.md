@@ -137,16 +137,29 @@ STRIDE keretrendszer használata
 
 ### A rendszer struktúrája
 <p align = "center">
-<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Component_diagram.svg">
+<img name = "component_diagram" src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Component_diagram.svg">
 </p>
 <p align = "center">
 6. ábra - Komponens diagram (Component diagram)
 </p>
 
-***
+A rendszer strutúrája a [6. ábrán](#component_diagram) látható. A felhasználók számmára 11 interfész érhető el:
+- `Regisztráció`: Ezen keresztül tudnak a rendszer felhasználói saját fiókot létrehozni maugnak.
+- `Bejelenetkezés`: A felhasználók és az admin ezen az interfészen keresztül tud bejelentkezni a rendszerbe.
+- `Személyes adat módosítása`: Ezen az interfészen keresztül van lehetősége a felhasználóknak módosítani a saját adataikat, és az admin pedig ezen keresztül tudja módosítani az összes felhasználó adatát.
+- `Személyes adat tötlése`: Ezen az interfészen keresztül van lehetősége az adminnak törölni a felhasználókat.
+- `Személyes adatok lekérdezése`: A rendszer felhasználói ezen keresztül érhetik el a saját tárolt adataikat.
+- `CAFF fájl vásárlása`: A felhasználók ezen keresztül tudnak vásárlást kezdeményezni a rendszeren belül, mely sikeres kimenetle után elérhetővé válik számukra az az adott CAFF fájl.
+- `CAFF fájl letöltése`: Ez az interfész biztosítja a rendszer használóinak a megvásárolt tartalmak letöltését.
+- `CAFF fájl feltöltése`: A felhasználók ezen keresztül tudják feltölteni a saját CAFF fájljaikat, melyeket a többi felhasználó megvásárolhat.
+- `CAFF fájl adatainak megtekintése`: Ezen az interfészen keresztül tudják a felhasználók elérni a rendszer által tárolt CAFF fájlok adatait.
+- `CAFF fájl törlése`: A CAFF fájlok tulajdonosai, vagy az admin felhasználó ezen keresztül tudnak törtlést kezdeményezni.
+- `Kommentek kezelése`: Ez az interfész felel a feltöltött CAFF fájlok kommentelésének biztosításáért. A felhasználók írhatnak, módosíthatnak és törölhetnek saját kommenteket az egyes fájlokhoz.
+
+Mind a `CAFF fájlkezelő`, mind a `Fizetés kezelő` logikai komponens esetében szükség van az aktuális felhasználó szerepkörének, és azonosítójának lekérdezésére. Az ehhez szükséges interfészt a `Felhasználói adatkezelőnek` kell biztosítania. Továbbá a `CAFF fájlkezelőnek` szüksége van egy olyan interfészre, mely keresztül validálhatja, és feldolgozhatja a felhasználó által feltöltött/lekért CAFF fájlokat. Ezt az interfészt a `CAFF feldolgozó` logikai komponens valósítja meg. A [7. ábrán](#sec_component_diagram) UMLSec segítségével meg lett határozva, hogy a rendszernek milyen biztosnági követelményeknek kell megfelelnie. Biztonsági szempontból kritikus komponenseknek minősülnek a `Felhasználói adatbázis`, a `Napló` és a `CAFF adatbázis`. Kommentekben pedig látható, hogy milyen erőforrások védelmét kell biztosítania a velük kommunikáló komponenseknek.
 
 <p align = "center">
-<img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Sec_component_diagram.svg">
+<img name = "sec_component_diagram" src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Sec_component_diagram.svg">
 </p>
 <p align = "center">
 7. ábra - Biztonsági komponens diagram (Security component diagram)
