@@ -267,9 +267,11 @@ Főbb céljaink a tesztelés során a következők:
 * Keresés a képek között
 * Kommentek írása
 * Regisztráció működése
+* Bejelentkezés működése
 * Fájlfeltöltés/letöltés
 * Fizetés végrehajtásának működése
 * CAFF fájlok feldolgozásának működése
+
 
 ### Biztonsági tesztelés
 * Felhasználói jogosultságok tesztelése (ki töltheti le az adott képet, ki törölheti stb.)
@@ -281,17 +283,17 @@ Főbb céljaink a tesztelés során a következők:
    - C++ esetén a Microsoft-os coding standard-t alkalmazzuk
 * Coding standard betartásához statikus elemző
    - A használt fejlesztői környezetek figyelni fognak erre (Visual Studio, Android Studio, CLion)
+* Natív CAFF parser dinamikus tesztelése:
+   - Unit tesztek CIFF parsolására
+   - Integration tesztek CAFF fájlok parsolására.
 
 ### Módszerek
 1. Statikus analízis: 
    * Sonar Lint integrálva IDE-be. Ezzel valós idejű visszajelzést kapunk a kódminőségről. Egyszerre több különböző coding standard betartását segítik elő Sonar Lint szabályai: cert, misra, cwe, sans, owasp stb.
    * Code review: 
       - Manuális code review GitHub-on pull request során. 
-2. Natív CAFF parser dinamikus tesztelése:
-   * Unit tesztek CIFF parsolására
-   * Integration tesztek CAFF fájlok parsolására.
-3. Dinamikus analízis:
+2. Dinamikus analízis:
    * Fuzzing
-4. Native memory analysis:
+3. Native memory analysis:
    * Valgrind
 
