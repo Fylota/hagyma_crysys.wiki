@@ -10,7 +10,7 @@ A rendzser funkcionális követelményei az alábbiak:
 * felhasználóknak kell tudni CAFF fájlhoz megjegyzést hozzáfűzni
 * a rendszerben legyen adminisztrátor felhasználó, aki tud adatokat módosítani, törölni
 
-A fenti követelmények alapján az alábbi use case diagrammal dokumentáltuk a felhasználói szcenáriókat:
+A fenti követelmények alapján az 1.ábrával dokumentáltuk a felhasználói szcenáriókat:
 
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Use_Case.svg">
@@ -70,6 +70,21 @@ A funkcionális követelmények ismeretében nagy vonalakban felvázoltuk a rend
 
   * A felhasználók tevékenységét naplózni kell. 
 
+### Threat assesment
+
+A threat assessment folyamata alatt két tevékenységet végeztünk el: megállapítottuk az asseteket a rendszer use case-e alapján figyelembe véve a biztonsági követelményeket, illetve azonosítottunk potenciális veszélyeket a STRIDE keretrendszer segítségével.
+
+#### Assetek megállapítása
+
+Egyesével iteratívan elemeztük az egyes use-case-eket, hogy megállapítsuk a rendszer assetjeit. Threat, Risk, Vulnerability Analysis során
+Ehhez egyes´evel, iterat´ıvan
+elemezn¨unk kell az egyes use case-eket, hogy meg´allap´ıthassuk a rendszer assetjeit. A Threat, Risk, Vulnerability Analysis sor´an h´aromfajta assetet k¨ul¨on´ıt¨unk el:
+
+* fizikai assetek: szerver 
+* emberi assetek: felhasználók és adminisztrátorok 
+* logikai assetek: CAFF fájlok, felhasználók személyes adatai, fájlokhoz fűzött megjegyzések 
+
+Alapvetően fentebb az 1. ábra dokumentálja a felhasználók fejhasználási szcenárióit, viszont biztonsági követelmények kielégítése érdekében ki kell egészíteni a uce-case diagrammot. Az új diagrammot a 3. ábra mutatja. A regisztráción kívül az összes szcenárióhoz megköveteltük, hogy a actor (legyen az sima felhasználó vagy admin) legyen bejelentkezve a rendszerbe. 
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Sec_Use_Case.svg">
 </p>
@@ -77,15 +92,12 @@ A funkcionális követelmények ismeretében nagy vonalakban felvázoltuk a rend
 3. ábra - Biztonsági use case diagram (Security use case diagram)
 </p>
 
-### Threat assesment
-
-A threat assessment folyamata alatt két tevékenységet végeztünk el: megállapítottuk az asseteket a rendszer use case-e alapján figyelembe véve a biztonsági követelményeket, illetve azonosítottunk potenciális veszélyeket a STRIDE keretrendszer segítségével.
-
-#### Assetek megállapítása
-
-* fizikai assetek: szerver 
-* emberi assetek: felhasználók és adminisztrátorok 
-* logikai assetek: CAFF fájlok, felhasználók személyes adatai, fájlokhoz fűzött megjegyzések 
+Uce-case diagram alapján megállapítottuk a megvalósításhoz szükséges asseteket. 
+A use case-ek alapj´an meg´allap´ıthatjuk a megval´os´ıt´asukhoz sz¨uks´eges asseteket. A
+rendszer ¨uzemeltet´es´ehez sz¨uks´eg¨unk lesz fizikai assetekre. Egyr´eszt kelleni fognak szerverek, fizikai g´epek, amin a szoftverek futtathatjuk (a szerverek pontos sz´ama m´eretez´esi
+k´erd´es, amin´el a felhaszn´al´ok sz´am´at figyelembe kell venn¨unk). A t´avoli el´er´est biztos´ıtand´o,
+h´al´ozati eszk¨oz¨okre is sz¨uks´eg¨unk lesz. A use case alapj´an egyf´ele emberi assetet tudunk
+meghat´arozni: a hallgat´o.
 
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Data_flow_chart.svg">
