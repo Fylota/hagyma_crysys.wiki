@@ -82,7 +82,7 @@ Egyesével iteratívan elemeztük az egyes use-case-eket, hogy megállapítsuk a
 * emberi assetek: felhasználók és adminisztrátorok 
 * logikai assetek: CAFF fájlok, felhasználók személyes adatai, fájlokhoz fűzött megjegyzések 
 
-Alapvetően fentebb az 1. ábra dokumentálja a felhasználók fejhasználási szcenárióit, viszont biztonsági követelmények kielégítése érdekében ki kell egészíteni a uce-case diagrammot. Az új diagrammot a 3. ábra mutatja. A regisztráción kívül az összes szcenárióhoz megköveteltük, hogy a actor (legyen az sima felhasználó vagy admin) legyen bejelentkezve a rendszerbe. 
+Alapvetően fentebb az 1. ábra dokumentálja a felhasználók fejhasználási szcenárióit, viszont biztonsági követelmények kielégítése érdekében ki kell egészíteni a uce-case diagrammot. Az új diagrammot a 3. ábra mutatja. A regisztráción kívül az összes szcenárióhoz megköveteltük, hogy a aktor (legyen az sima felhasználó vagy admin) legyen bejelentkezve a rendszerbe. 
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Sec_Use_Case.svg">
 </p>
@@ -90,6 +90,7 @@ Alapvetően fentebb az 1. ábra dokumentálja a felhasználók fejhasználási s
 3. ábra - Biztonsági use case diagram (Security use case diagram)
 </p>
 
+A fenti diagrammon is látható, hogy az első aktor a felhasználó. A felhasználóknak regisztrálniuk kell tudni, mert később minden tevékenységhez be kell jelentkezni, ezért hogy a regisztrációs adatokat (de nem csak azokat)  letároljuk egy adatábzisra van szükség. Mivel az összes többi tevékenység bejelentkezéshez kötött, ezért  szükség van egy authentikációs komponensre, melynek a bejelentkeztetéshez szüksége van felhasználói adatokra, amelyek az előbb említett adatbázisban vannak eltárolva. A felhasználó részére biztosítani kell, hogy CAFF fájlokat tudjon keresni, feltölteni, letölteni és hozzájuk megjegyzéseket fűzni, ehhez szükség van arra hogy a CAFF fájlokat is eltároljuk, tehát szükség van még egy adatbázisra, amelyben a CAFF fájlokat tároljuk. A CAFF fájlok eléréséhez hozzáférés szükséges, hogy biztosítsuk, hogy csak a rá jogosultak érjék el a CAFF fájlokat, bevezettünk egy hozzáférésvédelmi komponenst. Alapvetően csak regisztrált felhasználóknak csak korlátolt hozzáférése van egy-egy CAFF fájlhoz. Egy fájlhoz egy felhasználónak akkor van korlátlan hozzáférése, ha ő a tulajdonosa vagy ha a felhasználó egy admin. A felhasználóknak egy CAFF fájl letöltéséhez először azt ki kell fizetniük, a fizetés lebonyolítához egy fizetés kezelő komponenst használunk. Miután a felhasználó fizetett a CAFF fájlért, a hozzáférés védelmi komponens engedélyezi a fájl letöltését. Amikor a felhasználó feltölt egy CAFF fájlt, azt először a rendszer feldolgozza (például előnézetet generál belőle), így szükség van egy CAFF feldolgozóra is. Az asseteket összefoglaló adatfolyam diagrammot a 4. ábra mutatja. 
 
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Data_flow_chart.svg">
@@ -98,7 +99,7 @@ Alapvetően fentebb az 1. ábra dokumentálja a felhasználók fejhasználási s
 4. ábra - Adatfolyam ábra (Data flow chart)
 </p>
 
-***
+Az adminok a rendszer másik aktorjai, nekünk is megvan minden lehetőségük, amik egy fejhasználónak, de ők még tudnak adatot törölni és adatot módosítani is. Alapvetően nekik is pontosan ugyan ott van a rendszerbe a belépési pontjuk, mint a felhasználóknak, ezért az ő adatfolyam adatfolyam diagramjuk többnyire ugyan úgy néz ki, mint a felhasználók esetében. Az adatolyam diagrammot az 5. ábra mutatja.
 
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Data_flow_chart_with_Admin.svg">
