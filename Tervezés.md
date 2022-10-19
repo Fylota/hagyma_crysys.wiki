@@ -76,9 +76,7 @@ A threat assessment folyamata alatt két tevékenységet végeztünk el: megáll
 
 #### Assetek megállapítása
 
-Egyesével iteratívan elemeztük az egyes use-case-eket, hogy megállapítsuk a rendszer assetjeit. Threat, Risk, Vulnerability Analysis során
-Ehhez egyes´evel, iterat´ıvan
-elemezn¨unk kell az egyes use case-eket, hogy meg´allap´ıthassuk a rendszer assetjeit. A Threat, Risk, Vulnerability Analysis sor´an h´aromfajta assetet k¨ul¨on´ıt¨unk el:
+Egyesével iteratívan elemeztük az egyes use-case-eket, hogy megállapítsuk a rendszer assetjeit. Threat, Risk, Vulnerability Analysis során az alábbi asseteket állapítottuk meg:
 
 * fizikai assetek: szerver 
 * emberi assetek: felhasználók és adminisztrátorok 
@@ -92,12 +90,6 @@ Alapvetően fentebb az 1. ábra dokumentálja a felhasználók fejhasználási s
 3. ábra - Biztonsági use case diagram (Security use case diagram)
 </p>
 
-Uce-case diagram alapján megállapítottuk a megvalósításhoz szükséges asseteket. 
-A use case-ek alapj´an meg´allap´ıthatjuk a megval´os´ıt´asukhoz sz¨uks´eges asseteket. A
-rendszer ¨uzemeltet´es´ehez sz¨uks´eg¨unk lesz fizikai assetekre. Egyr´eszt kelleni fognak szerverek, fizikai g´epek, amin a szoftverek futtathatjuk (a szerverek pontos sz´ama m´eretez´esi
-k´erd´es, amin´el a felhaszn´al´ok sz´am´at figyelembe kell venn¨unk). A t´avoli el´er´est biztos´ıtand´o,
-h´al´ozati eszk¨oz¨okre is sz¨uks´eg¨unk lesz. A use case alapj´an egyf´ele emberi assetet tudunk
-meghat´arozni: a hallgat´o.
 
 <p align = "center">
 <img src = "https://github.com/Fylota/hagyma_crysys/blob/main/Pictures/Data_flow_chart.svg">
