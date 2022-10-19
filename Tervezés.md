@@ -152,9 +152,9 @@ A rendszer strutúrája a [6. ábrán](#component_diagram) látható. A felhaszn
 - `CAFF fájl vásárlása`: A felhasználók ezen keresztül tudnak vásárlást kezdeményezni a rendszeren belül, mely sikeres kimenetle után elérhetővé válik számukra az az adott CAFF fájl.
 - `CAFF fájl letöltése`: Ez az interfész biztosítja a rendszer használóinak a megvásárolt tartalmak letöltését.
 - `CAFF fájl feltöltése`: A felhasználók ezen keresztül tudják feltölteni a saját CAFF fájljaikat, melyeket a többi felhasználó megvásárolhat.
-- `CAFF fájl adatainak megtekintése`: Ezen az interfészen keresztül tudják a felhasználók elérni a rendszer által tárolt CAFF fájlok adatait.
+- `CAFF fájl keresés`: Ezen az interfészen keresztül tudják a felhasználók elérni a rendszer által tárolt CAFF fájlokat.
 - `CAFF fájl törlése`: A CAFF fájlok tulajdonosai, vagy az admin felhasználó ezen keresztül tudnak törtlést kezdeményezni.
-- `Kommentek kezelése`: Ez az interfész felel a feltöltött CAFF fájlok kommentelésének biztosításáért. A felhasználók írhatnak, módosíthatnak és törölhetnek saját kommenteket az egyes fájlokhoz.
+- `Kommentek kezelése`: Ez az interfész felel a feltöltött CAFF fájlok kommentelésének biztosításáért. A felhasználók írhatnak kommenteket az egyes fájlokhoz, és módosíthatják vagy törölhetik a saját kommentjeiket.
 
 Mind a `CAFF fájlkezelő`, mind a `Fizetés kezelő` logikai komponens esetében szükség van az aktuális felhasználó szerepkörének, és azonosítójának lekérdezésére. Az ehhez szükséges interfészt a `Felhasználói adatkezelőnek` kell biztosítania. Továbbá a `CAFF fájlkezelőnek` szüksége van egy olyan interfészre, mely keresztül validálhatja, és feldolgozhatja a felhasználó által feltöltött/lekért CAFF fájlokat. Ezt az interfészt a `CAFF feldolgozó` logikai komponens valósítja meg. A [7. ábrán](#sec_component_diagram) UMLSec segítségével meg lett határozva, hogy a rendszernek milyen biztosnági követelményeknek kell megfelelnie. Biztonsági szempontból kritikus komponenseknek minősülnek a `Felhasználói adatbázis`, a `Napló` és a `CAFF adatbázis`. Kommentekben pedig látható, hogy milyen erőforrások védelmét kell biztosítania a velük kommunikáló komponenseknek.
 
