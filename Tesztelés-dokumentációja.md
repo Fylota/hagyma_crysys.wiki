@@ -1,4 +1,35 @@
 # Natív parser
+A hatékony adatfeldolgozás érdekében a CAFF fájlok feldolgozásáért felelős komponenst C++ nyelven készítettük el. Mivel a C++ nem menedzselt nyelv, ezért kiemelt figyelmet fordítottunk a memóriakezelésre. Ahol lehetett kerültük a dinamikus tárhelyfoglalást, továbbá pointerek helyett referenciákat alkalmazatunk. Annak érdekében, hogy az dinamikusan változó fájlméretekre felkészítsük a komponenst, C tömbök helyett a C++ nyelvben bevezetett `std::vector`-okat használtuk használtuk. A `CAFF` szabvány elég pontosan meghatározza, hogy az egyes értékek hány bájtot foglalnak, éppen ezért a C++ 11 óta elérhető fix hosszúságú `int8_t`, int16_t` és `int64_t` típusokat használtuk annak megfelelően, hogy 1, 2 vagy 8 bájtos értékeket kell tárolni. Mindezek mellett természetesen többféle módon is tesztük a komponenst, a hibamentes futás garantálása érdekében.
+
+## Google Test
+Unit és integration tesztek írásához a `Google Test` keretrendszert használtuk, melyet `git submodule`-ként tettünk elérhetővé a reponkban.   
+4 osztályhozt készültek tesztek, melyek a következők: 
+- `CAFF`, 
+- `CIFF`, 
+- `ParseUtils`,
+- `DateValidator`.
+
+A `CAFF` és a `CIFF` osztályok esetében, mivel a publikus interfészük főleg a `byte` tömbként megadott `CAFF` és `CIFF` fájlok feldolgozására korlátozódik, ezért csak integrációs tesztek készültek, melyek során a mintaként kapott `CIFF` és `CAFF` fájlokon történik a tesztelés.
+
+|![image](https://user-images.githubusercontent.com/43246998/205458056-86a3a3b1-bdf7-4310-8370-1ee44745aef8.png)|
+|:--:|
+|`CAFF` tesztek futtatása|
+
+|![image](https://user-images.githubusercontent.com/43246998/205458233-d7c26a26-d569-48aa-832c-2e79aac08f06.png)|
+|:--:|
+|`CIFF` tesztek futtatása|
+
+A `ParseUtils` osztály tesztjeiben főleg azon van a hangsúly, hogy a kapott endianess-nek megfelelően történik a bájtok beolvasása.
+
+|![image](https://user-images.githubusercontent.com/43246998/205458310-b6d131a5-47ac-4785-b9ba-40c38b199de0.png)|
+|:--:|
+|`ParseUtils` tesztek futtatása|
+
+Végezetül pedig a `DateValidator` esetén különböző, problémás és helyes dátumok tesztelése hajtódik végre. Nem fogadjuk el például a jövőbeli dátumokat, mint a `CAFF` fájl keletkezési ideje. De mivel a szabvány szerint a `CAFF` a `GIF` alternatívája lett volna, ezért az is invalid dátumnak számít, ha sokkal a `GIF` megjelenése előtti dátumot adnak meg. (Jelen esetben 1980 előttit.) Arra is figyeltünk temészetesen, hogy szökőév esetén a február 29 napos, és, hogy bizonyos hónapok csak 30 napból állnak. A további szálsőséges esetek validációját az `std::get_time` metódusra bíztuk.
+
+|![image](https://user-images.githubusercontent.com/43246998/205458371-8f6c1de8-69e8-4246-8021-47b4eb557870.png)|
+|:--:|
+|`DateValidator` tesztek futtatása| 
 
 # Backend
 
