@@ -48,6 +48,15 @@ A komponens dinamikus teszteléséhez az `AFL` fuzzert használtuk, és az esetl
 
 # Backend
 
+## Statikus kód analízis
+A Visual Studio beépítetten is elég sok ellenőrzés végez a kódon, és a főbb codesmell-eket és hibákat könnyen felderíti. Ezenfelül a ReSharper segítségével javítottunk még hibákat a kódban. Végül pedig SonarQube-al elemeztük a kódot. A SonarQube semmilyen hibát és vulnerability-t nem talált, csak Code Smell-eket, amelyek nagyrészét ki is javítottuk.
+|![image](https://user-images.githubusercontent.com/51616091/205464948-4228e64a-ce7b-47cd-b47c-c78545c9ca44.png)|
+|:--:|
+|`SonarQube` futtatása |
+
+## Integrációs tesztelés
+Az Backendhez írtunk integrációs teszteket is, amelyek az endpointokat tesztelik különböző bemenetekkel, hangsúlyt fektetve az autorizáció és az autentikáció helyességére.
+
 # Frontend
 Az Android alkalmazás elkészítése során a backend-en megvalósított funkciókat használtuk, ezeken felül semmilyen komoly logikát nem valósítottunk meg frontend oldalon, így végeredményben arra jutottunk, hogy a funkcionalitást legfőképpen csak a backend esetén érdemes tesztelni.
 
