@@ -25,11 +25,18 @@ A `ParseUtils` osztály tesztjeiben főleg azon van a hangsúly, hogy a kapott e
 |:--:|
 |`ParseUtils` tesztek futtatása|
 
-Végezetül pedig a `DateValidator` esetén különböző, problémás és helyes dátumok tesztelése hajtódik végre. Nem fogadjuk el például a jövőbeli dátumokat, mint a `CAFF` fájl keletkezési ideje. De mivel a szabvány szerint a `CAFF` a `GIF` alternatívája lett volna, ezért az is invalid dátumnak számít, ha sokkal a `GIF` megjelenése előtti dátumot adnak meg. (Jelen esetben 1980 előttit.) Arra is figyeltünk temészetesen, hogy szökőév esetén a február 29 napos, és, hogy bizonyos hónapok csak 30 napból állnak. A további szálsőséges esetek validációját az `std::get_time` metódusra bíztuk.
+Végezetül pedig a `DateValidator` esetén különböző, problémás és helyes dátumok tesztelése hajtódik végre. Nem fogadjuk el például a jövőbeli dátumokat, mint a `CAFF` fájl keletkezési ideje. De mivel a szabvány szerint a `CAFF` a `GIF` alternatívája lett volna, ezért az is invalid dátumnak számít, ha sokkal a `GIF` megjelenése előtti dátumot adnak meg. (Jelen esetben 1980 előttit.) Arra is figyeltünk temészetesen, hogy szökőév esetén a február 29 napos, és, hogy bizonyos hónapok csak 30 napból állnak. A további szélsőséges esetek validációját az `std::get_time` metódusra bíztuk.
 
 |![image](https://user-images.githubusercontent.com/43246998/205458371-8f6c1de8-69e8-4246-8021-47b4eb557870.png)|
 |:--:|
-|`DateValidator` tesztek futtatása| 
+|`DateValidator` tesztek futtatása|
+
+## Sonarlint
+Statikus kódelemzőnek a kiváló IDE támogatással rendelkező `SonarLint` plugint haszáltuk, mint a többi komponensnél is. A fejlesztés során igyekezetünk az összes figyelmeztetést a javasoltak szerint kijavítani, de volt pár, melynek nem éreztük szükségét, ilyen volt a specifikus exception-ök használata az `std::runtime_exception` helyett. Mivel ennek a komponensnek a komplexitása nem túl nagy, ezért nem éreztük szükségét a specifikus exception osztályok használatának. A másik `SonarLint` javaslat, amit figyelmen kívül hagytunk, az a `reinterpret_cast` használatának kerülése volt. Ennek egyszerű oka volt, ugyanis a helyette javasolt `std::bit_cast` csak C++ 20-tól érhető el, és a mi alkalmazásunk a C++ 14-es verziójára épül.
+|![image](https://user-images.githubusercontent.com/43246998/205458683-c8291dfa-b800-4cf1-9f69-93692887a149.png)|
+|:--:|
+|`SonarLint` futtatása (a fentebb említett javaslatok kivételével)|
+
 
 # Backend
 
