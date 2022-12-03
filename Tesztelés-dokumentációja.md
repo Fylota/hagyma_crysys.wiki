@@ -1,5 +1,5 @@
 # Natív parser
-A hatékony adatfeldolgozás érdekében a CAFF fájlok feldolgozásáért felelős komponenst C++ nyelven készítettük el. Mivel a C++ nem menedzselt nyelv, ezért kiemelt figyelmet fordítottunk a memóriakezelésre. Ahol lehetett kerültük a dinamikus tárhelyfoglalást, továbbá pointerek helyett referenciákat alkalmazatunk. Annak érdekében, hogy az dinamikusan változó fájlméretekre felkészítsük a komponenst, C tömbök helyett a C++ nyelvben bevezetett `std::vector`-okat használtuk használtuk. A `CAFF` szabvány elég pontosan meghatározza, hogy az egyes értékek hány bájtot foglalnak, éppen ezért a C++ 11 óta elérhető fix hosszúságú `int8_t`, int16_t` és `int64_t` típusokat használtuk annak megfelelően, hogy 1, 2 vagy 8 bájtos értékeket kell tárolni. Mindezek mellett természetesen többféle módon is tesztük a komponenst, a hibamentes futás garantálása érdekében.
+A hatékony adatfeldolgozás érdekében a CAFF fájlok feldolgozásáért felelős komponenst C++ nyelven készítettük el. Mivel a C++ nem menedzselt nyelv, ezért kiemelt figyelmet fordítottunk a memóriakezelésre. Ahol lehetett kerültük a dinamikus tárhelyfoglalást, továbbá pointerek helyett referenciákat alkalmazatunk. Annak érdekében, hogy az dinamikusan változó fájlméretekre felkészítsük a komponenst, C tömbök helyett a C++ nyelvben bevezetett `std::vector`-okat használtuk használtuk. A `CAFF` szabvány elég pontosan meghatározza, hogy az egyes értékek hány bájtot foglalnak, éppen ezért a C++ 11 óta elérhető fix hosszúságú `int8_t`, `int16_t` és `int64_t` típusokat használtuk annak megfelelően, hogy 1, 2 vagy 8 bájtos értékeket kell tárolni. Mindezek mellett természetesen többféle módon is tesztük a komponenst, a hibamentes futás garantálása érdekében.
 
 ## Google Test
 Unit és integration tesztek írásához a `Google Test` keretrendszert használtuk, melyet `git submodule`-ként tettünk elérhetővé a reponkban.   
@@ -37,6 +37,14 @@ Statikus kódelemzőnek a kiváló IDE támogatással rendelkező `SonarLint` pl
 |:--:|
 |`SonarLint` futtatása (a fentebb említett javaslatok kivételével)|
 
+## AFL és Valgrind
+A komponens dinamikus teszteléséhez az `AFL` fuzzert használtuk, és az esetleges crashek vizsgálatához pedig a `CLion` beépített `Valgrind` pluginjét. Az `AFL` eszköz nagyon hasznosnak bizonyult, hiszen több kisebb hibát is sikerült a segítségével detektálni. Egyedül a kis `CAFF` fájl generálását kellett megoldani, hogy a fuzzying hatékonyabb legyen, több esetet le tudjon fedni. Utóbbi érdekében nem csak 1 szálon futtatuk az `AFL`-t, az alapértelmezett master mellé, további slave folyamatokat is indítottunk. A master determinisztikus ellenőrzése mellett, így random eseteket is ki tudtunk próbálni.
+| ![image](https://user-images.githubusercontent.com/43246998/205459067-5e93e0d2-639b-47ca-91fa-9f6b8811716d.png) | ![image](https://user-images.githubusercontent.com/43246998/205459076-3c041468-00ef-4f68-b6f5-0bc7a17df4c8.png) |
+|--|--|
+|![image](https://user-images.githubusercontent.com/43246998/205459092-e03cc145-4fff-4e4c-9d66-da2a4c801b12.png)|![image](https://user-images.githubusercontent.com/43246998/205459102-d39aa788-9432-44a0-97e9-ea747dbd3f72.png)|
+|![image](https://user-images.githubusercontent.com/43246998/205459115-b9e96f5e-2da8-403f-b621-947d9499d7f7.png)|![image](https://user-images.githubusercontent.com/43246998/205459120-8b406d9a-fc9c-4726-b516-1f968a7de8a7.png)|
+|![image](https://user-images.githubusercontent.com/43246998/205459125-3e2050e0-a696-44db-9018-46bd74418e9a.png)||
+|AFL master és slave folyamatok eredménye||
 
 # Backend
 
