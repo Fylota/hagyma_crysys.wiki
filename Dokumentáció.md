@@ -64,6 +64,19 @@ Az Backendhez írtunk integrációs teszteket is, amelyek az endpointokat teszte
 |:--:|
 |Tesztek lefutása|
 
+## Autentikáció - Autorizáció
+
+A Backenden az összes endpoint 2 kivételével (login/register) csak autentikált felhasználók számára érhető el. Az autentikációhóz JWT tokent használunk. Megfelelő email cím és jelszó megadásával a login endpoint visszaad a felhasználónak egy tokent, amely segítségével 30 percig hozzáférhet az endpointokhoz. Vannak endpointok, amelyek pedig csak Admin szerepkörrel rendelkező felhasználóknak érhetőek el.
+
+## Auditálás
+
+A fontosabb tevékenységeket naplózza a rendszer és adatbázisba menti, így bármikor visszanézhető, ha szükséges.
+
+## API
+
+Az endpointok információit Swagger segítségével publikáljuk.
+
+
 # Frontend
 Az Android alkalmazás elkészítése során a backend-en megvalósított funkciókat használtuk, ezeken felül semmilyen komoly logikát nem valósítottunk meg frontend oldalon, így végeredményben arra jutottunk, hogy a funkcionalitást legfőképpen csak a backend esetén érdemes tesztelni.
 
@@ -73,3 +86,7 @@ Végeredményben tehát hosszas egyeztetés során arra jutottunk, hogy a fronte
 
 ## Statikus kód analízis
 Statikus analízist a frontend írása közben is használtunk a kódminőség javítása érdekében. Az Android Studio beépített ellenőrzőjét és a `SonarLint` plugint használtuk. Ezek az eszközök hasznosak voltak az általános kódminőség növelésére (nem használt importok, változók jelzése), Kotlin nyelvi sajátosságainak betartatására (ne maradjanak redundáns pontosvesszők), a Kotlin coroutine-ok helyes használatára (liveData, ViewModelScope és LifecycleScope, Dispatchers) és az Android specifikus fájlok (layoutok, Manifest) ellenőrzésére.
+
+## Automatikus API kliens generálás
+
+A backend által generált swagger leírás alapján, az OpenAPITools segítéségével generáljuk le az android alkalmazásban a modelleket és az API hívásokhoz szükséges kódot.
