@@ -60,7 +60,7 @@ Az Backendhez írtunk integrációs teszteket is, amelyek az endpointokat teszte
 |:--:|
 |Kód lefedettség|
 
-|![image](https://user-images.githubusercontent.com/51616091/205497251-66d4babc-d500-4a8b-ac12-c06ba50fe920.png)|
+|![image](https://user-images.githubusercontent.com/51616091/205510341-2ce859ab-80c9-4195-a545-39ac5357b4b4.png)|
 |:--:|
 |Tesztek lefutása|
 
