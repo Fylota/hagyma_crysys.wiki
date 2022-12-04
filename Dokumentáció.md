@@ -66,3 +66,6 @@ Az Android alkalmazás elkészítése során a backend-en megvalósított funkci
 Ami felmerült a frontend tesztelésének kapcsán, hogy a biztonság ellenőrzése végett azt tesztelhetnénk, hogy csak azon felhasználók tudják használni az alkalmazás funkcióit, akik sikeresen beléptek, még nem regisztrált felhasználók nem tudnak belépni. Azonban végül ezt a tesztet pont a biztonság érdekében nem írtuk meg, hiszen ebben az esetben egy regisztrált felhasználó e-mail címét és a hozzá tartozó jelszót bele kellene írnunk a funkció teszteléséhez, amihez így könnyen hozzáférhet bárki az Android alkalmazásból generált APK fájlt visszafejtve.
 
 Végeredményben tehát hosszas egyeztetés során arra jutottunk, hogy a frontend tesztelésére nincs szükség, amennyiben a natív parser és a backend tesztelésre kerül. 
+
+## Statikus kód analízis
+Statikus analízist a frontend írása közben is használtunk a kódminőség javítása érdekében. Az Android Studio beépített ellenőrzőjét és a `SonarLint` plugint használtuk. Ezek az eszközök hasznosak voltak az általános kódminőség növelésére (nem használt importok, változók jelzése), Kotlin nyelvi sajátosságainak betartatására (ne maradjanak redundáns pontosvesszők), a Kotlin coroutine-ok helyes használatára (liveData, ViewModelScope és LifecycleScope, Dispatchers) és az Android specifikus fájlok (layoutok, Manifest) ellenőrzésére.
