@@ -55,7 +55,10 @@ A Visual Studio beépítetten is elég sok ellenőrzés végez a kódon, és a f
 |`SonarQube` futtatása |
 
 ## Integrációs tesztelés
-Az Backendhez írtunk integrációs teszteket is, amelyek az endpointokat tesztelik különböző bemenetekkel, hangsúlyt fektetve az autorizáció és az autentikáció helyességére.
+Az Backendhez írtunk integrációs teszteket is, amelyek az endpointokat tesztelik különböző bemenetekkel, hangsúlyt fektetve az autorizáció és az autentikáció helyességére. A teszteket egy külön projektbe szerveztük `BackendTest` néven. Keretrendszernek az xUnit-ot használtuk.
+|TODO kép tesztlefedettségről és helyes lefutásról|
+|:--:|
+|Kód lefedettség és lefutás |
 
 # Frontend
 Az Android alkalmazás elkészítése során a backend-en megvalósított funkciókat használtuk, ezeken felül semmilyen komoly logikát nem valósítottunk meg frontend oldalon, így végeredményben arra jutottunk, hogy a funkcionalitást legfőképpen csak a backend esetén érdemes tesztelni.
