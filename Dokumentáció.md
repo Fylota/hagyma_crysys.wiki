@@ -56,7 +56,7 @@ A Visual Studio beépítetten is elég sok ellenőrzés végez a kódon, és a f
 
 ## Integrációs tesztelés
 Az Backendhez írtunk integrációs teszteket is, amelyek az endpointokat tesztelik különböző bemenetekkel, hangsúlyt fektetve az autorizáció és az autentikáció helyességére. A teszteket egy külön projektbe szerveztük `BackendTest` néven. Keretrendszernek az xUnit-ot használtuk.
-|![image](https://user-images.githubusercontent.com/51616091/205497164-e54afa73-7f7a-4833-8960-5ae4af7af52d.png)|
+|![image](https://user-images.githubusercontent.com/51616091/205509931-de0e14dd-7ea8-4d15-a556-947a1a815f8b.png)|
 |:--:|
 |Kód lefedettség|
 
